@@ -93,4 +93,7 @@ async function main() {
   console.log("Dispatched:", dispatchResult);
 }
 
-main().catch(console.error);
+main().catch((error) => {
+  console.error(error);
+  process.exitCode = 1;
+});

@@ -86,4 +86,7 @@ async function main() {
   console.log(`Details:`, validation.details);
 }
 
-main().catch(console.error);
+main().catch((error) => {
+  console.error(error);
+  process.exitCode = 1;
+});
